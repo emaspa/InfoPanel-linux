@@ -32,7 +32,8 @@ does not remove user profiles.
 | AUR dependency | Ubuntu 26.04 | Fedora 44 |
 | --- | --- | --- |
 | glibc | libc6 | glibc |
-| gcc-libs | libgcc-s1, libstdc++6 | libgcc, libstdc++ |
+| libgcc | libgcc-s1 | libgcc |
+| libstdc++ | libstdc++6 | libstdc++ |
 | zlib | zlib1g | zlib-ng-compat |
 | icu | libicu78 | libicu |
 | fontconfig | libfontconfig1 | fontconfig |

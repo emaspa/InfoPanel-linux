@@ -1,7 +1,7 @@
 # Maintainer: Emanuele Sparvoli <sparvoli@gmail.com>
 pkgname=infopanel-bin
 pkgver=0.4.9
-pkgrel=1
+pkgrel=2
 pkgdesc="Hardware monitoring dashboards for desktop overlays, USB LCD panels and web browsers"
 arch=('x86_64')
 url="https://github.com/emaspa/InfoPanel-linux"
